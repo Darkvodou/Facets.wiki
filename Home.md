@@ -22,6 +22,7 @@ A growing toolbox for builders using [FastAsyncWorldEdit](https://github.com/Int
 |---|---|---|
 | [[Fuzzy Fill]] | `//fuzzyfill` | Fills the air around you without leaking through small holes |
 | [[Symmetry]] | `//sym` | Copies your building around a point, by hand and with FAWE |
+| [[Menu]] | Nether star | Symmetry, selections and global masks in a few clicks |
 
 ## Getting started
 - [[Installation]]

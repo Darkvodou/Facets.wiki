@@ -27,10 +27,16 @@
 |---|---|---|
 | `max-range` | `128` | Largest distance from the point at which blocks are copied |
 | `default-type` | `cross2d` | Type used by `//sym set` when none is given |
+| `confirm-seconds` | `20` | Time to `//confirm` a FAWE edit going beyond the player's range |
 | `worldedit` | `true` | Copies FAWE edits |
 | `vanilla` | `true` | Copies blocks placed and broken by hand, and sign text |
 | `marker.enabled` | `true` | Shows the symmetry point with particles |
 | `marker.refresh-ticks` | `10` | Ticks between two refreshes |
+
+### menu
+| Option | Default | Description |
+|---|---|---|
+| `item` | `nether_star` | Item opening the [[Menu]] with a right click |
 
 ## messages.yml
 Messages use legacy color codes (`&7`, `&c`...) and `&#rrggbb` for hex colors. Placeholders are written `{name}`.

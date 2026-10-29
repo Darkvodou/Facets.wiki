@@ -17,6 +17,7 @@
 | `moretools.loft` | Loft selection, `//loft`, `//rpos1`, `//rpos2` |
 | `moretools.fuzzyfill` | `//fuzzyfill`, `//fuzzyfillh`, `//fuzzyfillr` |
 | `moretools.symmetry` | `//sym` |
+| `moretools.menu` | The [[Menu]] (right click with a nether star) |
 | `moretools.reload` | `/moretools reload` |
 
 All of them default to operators.

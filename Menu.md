@@ -1,0 +1,32 @@
+# Menu
+
+Right click with a **nether star** to open the MoreTools menu (permission `moretools.menu`).
+The item can be changed in the [[Configuration]] (`menu.item`).
+
+The menu reopens on the last tab you used. Its buttons run the usual commands, so their messages and permissions apply.
+
+![The MoreTools menu](images/menu-overview.png)
+
+## Symmetry tab
+- Current symmetry: type, point, world and range.
+- **Set the point here**, **pause / resume**, **remove**.
+- One button per [[Symmetry]] type: changes the type, or creates the symmetry if you have none.
+- Range: `-16`, `-1`, `+1`, `+16`, and the spyglass sets it back to the maximum.
+
+![Symmetry tab](images/menu-symmetry.png)
+
+## Selections tab
+Every FAWE selection mode (cuboid, extend, poly, ellipsoid, sphere, cyl, convex, polyhedral, fuzzy) and the [[Loft]] selections.
+The current mode glows. The barrier clears the selection.
+
+![Selections tab](images/menu-selections.png)
+
+## Masks tab
+- **Current global mask**, as typed with `//gmask`.
+- **Save as favorite**: keeps the current mask (up to 18 per player, saved in `favorites.yml`).
+- **Favorites**: left click to set it as global mask, right click to remove it.
+- **Remove the global mask**.
+
+A mask set before the server started is shown as set, without its text: set it again to see it.
+
+![Masks tab](images/menu-masks.png)

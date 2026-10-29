@@ -23,6 +23,8 @@ The point is shown by a small cross of particles: orange when active, gray when 
 
 ![The symmetry point marker](images/symmetry-marker.png)
 
+Everything here can also be done from the Symmetry tab of the [[Menu]].
+
 ## Types
 
 | Type | Symmetry | Blocks per block placed |
@@ -71,4 +73,18 @@ Copies are turned along with their position:
 With `megastar`, some copies lie on their side. A block that cannot take the new orientation (stairs facing up, for example) keeps its own.
 
 ## Range
-Blocks further than the range from the point (along any axis) are not copied. Your own range (`//sym range`) can never go over `symmetry.max-range`.
+Blocks further than the range from the point (along any axis, height included) are not copied. Your own range (`//sym range`) can never go over `symmetry.max-range`.
+
+When a FAWE edit goes beyond your own range, it asks first:
+
+> This edit goes beyond your symmetry range (32). Copy it up to 128 blocks? Your range will become 128. (20s) **[Confirm]** **[Cancel]**
+
+- **[Confirm]** or `//confirm`: the edit is copied up to `symmetry.max-range`, and your range becomes that maximum.
+- **[Cancel]** or `//cancel`: the edit is cancelled.
+- No answer within `symmetry.confirm-seconds` (20 seconds by default): the edit goes on, copied only within your range.
+
+For a selection (`//set`, `//replace`...) the question comes before any block is placed. For brushes and pastes, the edit pauses at the first block out of range.
+
+Blocks beyond `symmetry.max-range` are never copied: a message tells you how many were left out.
+
+![Confirming an edit beyond the range](images/symmetry-confirm.png)

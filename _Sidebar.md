@@ -9,6 +9,7 @@
 **Tools**
 - [[Fuzzy Fill]]
 - [[Symmetry]]
+- [[Menu]]
 
 **Setup**
 - [[Installation]]
