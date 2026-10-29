@@ -1,0 +1,37 @@
+# Configuration
+
+`plugins/MoreTools/config.yml` and `messages.yml` are created on first launch. New options are added to them on each update, without touching your values.
+`/moretools reload` reloads both files.
+
+## config.yml
+
+### loft
+| Option | Default | Description |
+|---|---|---|
+| `particles.shown-by-default` | `true` | Shows the selection particles (each player can toggle them with `//loft viz`) |
+| `particles.refresh-ticks` | `10` | Ticks between two refreshes |
+| `particles.view-distance` | `128` | Particles further than this are not sent |
+| `particles.force` | `true` | Shows particles more than 32 blocks away |
+| `particles.show-to-others` | `false` | Also shows a player's selection to the players around |
+| `particles.max-particles` | `4000` | Above this, lines are thinned out |
+| `particles.outline`, `net`, `frame-start`, `point` | | Particle styles (`particle`, `step`, `count`, `spread`, `color`, `size`) |
+| `set.default-net-count` | `5` | Lines in each direction for `//loft set -n` |
+
+### fuzzyfill
+| Option | Default | Description |
+|---|---|---|
+| `max-radius` | `64` | Largest radius accepted by `//fuzzyfill` |
+
+### symmetry
+| Option | Default | Description |
+|---|---|---|
+| `max-range` | `128` | Largest distance from the point at which blocks are copied |
+| `default-type` | `cross2d` | Type used by `//sym set` when none is given |
+| `worldedit` | `true` | Copies FAWE edits |
+| `vanilla` | `true` | Copies blocks placed and broken by hand, and sign text |
+| `marker.enabled` | `true` | Shows the symmetry point with particles |
+| `marker.refresh-ticks` | `10` | Ticks between two refreshes |
+
+## messages.yml
+Messages use legacy color codes (`&7`, `&c`...) and `&#rrggbb` for hex colors. Placeholders are written `{name}`.
+An empty message is not sent.
