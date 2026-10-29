@@ -1,10 +1,14 @@
 **[[Home]]**
 
-**Tools**
+**Selections**
 - [[Loft]]
+
+**Masks**
+- [[Panes Mask]]
+
+**Tools**
 - [[Fuzzy Fill]]
 - [[Symmetry]]
-- [[Panes Mask]]
 
 **Setup**
 - [[Installation]]
