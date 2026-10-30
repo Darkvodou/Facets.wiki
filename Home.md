@@ -1,4 +1,4 @@
-# MoreTools
+# FACETS
 
 A growing toolbox for builders using [FastAsyncWorldEdit](https://github.com/IntellectualSites/FastAsyncWorldEdit) on Paper.
 
