@@ -1,7 +1,7 @@
 # Configuration
 
-`plugins/MoreTools/config.yml` and `messages.yml` are created on first launch. New options are added to them on each update, without touching your values.
-`/moretools reload` reloads both files.
+`plugins/Facets/config.yml` and `messages.yml` are created on first launch. New options are added to them on each update, without touching your values.
+`/facets reload` reloads both files.
 
 ## config.yml
 

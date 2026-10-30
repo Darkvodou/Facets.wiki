@@ -1,11 +1,11 @@
 # Menu
 
-Right click with a **nether star** to open the MoreTools menu (permission `moretools.menu`).
+Right click with a **nether star** to open the Facets menu (permission `facets.menu`).
 The item can be changed in the [[Configuration]] (`menu.item`).
 
 The menu reopens on the last tab you used. Its buttons run the usual commands, so their messages and permissions apply.
 
-![The MoreTools menu](images/menu-overview.png)
+![The Facets menu](images/menu-overview.png)
 
 ## Symmetry tab
 - Current symmetry: type, point, world and range.

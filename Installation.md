@@ -6,19 +6,20 @@
 - Java 21
 
 ## Steps
-1. Download `MoreTools-<version>.jar` and put it in your server's `plugins/` folder, next to FastAsyncWorldEdit.
+1. Download `Facets-<version>.jar` and put it in your server's `plugins/` folder, next to FastAsyncWorldEdit.
 2. Restart the server.
-3. Edit `plugins/MoreTools/config.yml` and `messages.yml` if needed, then run `/moretools reload`.
+3. Edit `plugins/Facets/config.yml` and `messages.yml` if needed, then run `/facets reload`.
 
 ## Permissions
 
 | Permission | Access |
 |---|---|
-| `moretools.loft` | Loft selection, `//loft`, `//rpos1`, `//rpos2` |
-| `moretools.fuzzyfill` | `//fuzzyfill`, `//fuzzyfillh`, `//fuzzyfillr` |
-| `moretools.symmetry` | `//sym` |
-| `moretools.menu` | The [[Menu]] (right click with a nether star) |
-| `moretools.reload` | `/moretools reload` |
+| `facets.loft` | Loft selection, `//loft`, `//rpos1`, `//rpos2` |
+| `facets.fuzzyfill` | `//fuzzyfill`, `//fuzzyfillh`, `//fuzzyfillr` |
+| `facets.symmetry` | `//sym` |
+| `facets.variants` | [[Variants]]: `/variant`, `/family` |
+| `facets.menu` | The [[Menu]] (right click with a nether star) |
+| `facets.reload` | `/facets reload` |
 
 All of them default to operators.
 
