@@ -11,7 +11,7 @@ The menu reopens on the last tab you used. Its buttons run the usual commands, s
 - Current symmetry: type, point, world and range.
 - **Set the point here**, **pause / resume**, **remove**.
 - One button per [[Symmetry]] type: changes the type, or creates the symmetry if you have none.
-- Range: `-16`, `-1`, `+1`, `+16`, and the spyglass sets it back to the maximum.
+- Range: `-50`, `-10`, `-1`, `+1`, `+10`, `+50`, and **minimum** (1) or **maximum** at both ends. The spyglass shows the current range.
 
 ![Symmetry tab](images/menu-symmetry.png)
 

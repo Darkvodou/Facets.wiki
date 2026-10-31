@@ -3,11 +3,14 @@
 Fills the air around you without leaking through holes smaller than the tolerance. Handy to fill a cave, a room or a hull that is not perfectly closed.
 
 ```
-//fuzzyfill <pattern> <radius> [tolerance]
+//fuzzyfill <pattern> <radius> [tolerance] [direction]
 ```
 
 - `radius`: how far the fill can go, capped by `fuzzyfill.max-radius` in the [[Configuration]].
 - `tolerance`: the widest hole (in blocks) the fill does not go through. Defaults to 1.
+- `direction`: `down` by default. Takes the directions of `//fill`: `up`, `down`, `north`, `south`, `east`, `west`, `me` (where you look), `forward`, `back`, `left`, `right`.
+
+The tolerance can be left out before a direction: `//fuzzyfill stone 20 north`.
 
 Stand in the air you want to fill, then run the command.
 
@@ -17,12 +20,16 @@ Stand in the air you want to fill, then run the command.
 
 ## Variants
 
-| Command | Fills |
-|---|---|
-| `//fuzzyfill` | Everywhere around you |
-| `//fuzzyfillh` | Only the layer of your feet |
-| `//fuzzyfillr` | The layer of your feet and everything below it |
+The commands follow WorldEdit's `//fill` and `//fillr`.
 
-![//fuzzyfillh filling a single layer](images/fuzzyfill-layer.png)
+| Command | Fills | With `down` |
+|---|---|---|
+| `//fuzzyfill` | The layer of your feet, across the direction | The horizontal layer of your feet |
+| `//fuzzyfillr` | That layer and everything past it in the direction | That layer and everything below it |
+| `//fuzzyfills` | The whole sphere around you (no direction) | |
+
+With `north` or `south`, `//fuzzyfill` fills a vertical layer, like a hole in a wall. A layer is the same in both directions: `up` and `down` fill the same one.
+
+![//fuzzyfill filling a single layer](images/fuzzyfill-layer.png)
 
 Edits are undone with `//undo`.

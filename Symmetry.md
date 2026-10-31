@@ -19,7 +19,17 @@ Copies your building around a point in real time:
 
 Without a type, `//sym set` keeps your previous type, or uses `symmetry.default-type` from the [[Configuration]].
 
-The point is shown by a small cross of particles: orange when active, gray when paused.
+The point is shown by particles, in a shape and a color of its own for each type, and gray when paused:
+
+| Type | Shape | Color |
+|---|---|---|
+| `simple2d` | Horizontal circle around a vertical line | Orange |
+| `planx` / `plany` / `planz` | A square in the mirror plane | Red / green / blue, the colors of the axes |
+| `cross2d` | Two vertical squares | Magenta |
+| `cross3d` | Three squares | White |
+| `star2d` | Horizontal star of eight arms | Yellow |
+| `star3d` | Star in a horizontal square | Cyan |
+| `megastar` | Star in a cube | Purple |
 
 ![The symmetry point marker](images/symmetry-marker.png)
 
@@ -70,7 +80,7 @@ Copies are turned along with their position:
 
 ![Stair corners mirrored](images/symmetry-stairs.png)
 
-With `megastar`, some copies lie on their side. A block that cannot take the new orientation (stairs facing up, for example) keeps its own.
+With `megastar`, some copies lie on their side. Blocks that can turn every way follow (logs, pistons, observers...), and so do stairs whenever their shape allows it: straight stairs whose step stays horizontal, and inner corners. The others are placed as you placed them: outer corners, slabs, doors, fences, signs...
 
 ## Range
 Blocks further than the range from the point (along any axis, height included) are not copied. Your own range (`//sym range`) can never go over `symmetry.max-range`.

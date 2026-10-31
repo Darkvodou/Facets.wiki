@@ -15,7 +15,7 @@
 | Permission | Access |
 |---|---|
 | `facets.loft` | Loft selection, `//loft`, `//rpos1`, `//rpos2` |
-| `facets.fuzzyfill` | `//fuzzyfill`, `//fuzzyfillh`, `//fuzzyfillr` |
+| `facets.fuzzyfill` | `//fuzzyfill`, `//fuzzyfillr`, `//fuzzyfills` |
 | `facets.symmetry` | `//sym` |
 | `facets.variants` | [[Variants]]: `/variant`, `/family` |
 | `facets.menu` | The [[Menu]] (right click with a nether star) |
