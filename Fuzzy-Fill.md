@@ -7,7 +7,7 @@ Fills the air around you without leaking through holes smaller than the toleranc
 ```
 
 - `radius`: how far the fill can go, capped by `fuzzyfill.max-radius` in the [[Configuration]].
-- `tolerance`: the widest hole (in blocks) the fill does not go through. Defaults to 1.
+- `tolerance`: the widest hole (in blocks) the fill does not go through. Defaults to 1, at most 3 (`fuzzyfill.max-tolerance` in the [[Configuration]]).
 - `direction`: `down` by default. Takes the directions of `//fill`: `up`, `down`, `north`, `south`, `east`, `west`, `me` (where you look), `forward`, `back`, `left`, `right`.
 
 The tolerance can be left out before a direction: `//fuzzyfill stone 20 north`.

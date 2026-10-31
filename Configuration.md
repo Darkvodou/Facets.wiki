@@ -21,6 +21,7 @@
 | Option | Default | Description |
 |---|---|---|
 | `max-radius` | `64` | Largest radius accepted by `//fuzzyfill` |
+| `max-tolerance` | `3` | Largest tolerance accepted by `//fuzzyfill`, never more than the radius |
 
 ### symmetry
 | Option | Default | Description |
