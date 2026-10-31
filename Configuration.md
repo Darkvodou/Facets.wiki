@@ -10,7 +10,7 @@
 |---|---|---|
 | `particles.shown-by-default` | `true` | Shows the selection particles (each player can toggle them with `//loft viz`) |
 | `particles.refresh-ticks` | `10` | Ticks between two refreshes |
-| `particles.view-distance` | `128` | Particles further than this are not sent |
+| `particles.view-distance` | `256` | Particles further than this are not sent |
 | `particles.force` | `true` | Shows particles more than 32 blocks away |
 | `particles.show-to-others` | `false` | Also shows a player's selection to the players around |
 | `particles.max-particles` | `4000` | Above this, lines are thinned out |
