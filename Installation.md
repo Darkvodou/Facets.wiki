@@ -16,7 +16,10 @@
 |---|---|
 | `facets.loft` | Loft selection, `//loft`, `//rpos1`, `//rpos2` |
 | `facets.fuzzyfill` | `//fuzzyfill`, `//fuzzyfillr`, `//fuzzyfills` |
-| `facets.symmetry` | `//sym` |
+| `facets.symmetry` | [[Symmetry]]: `//sym` |
+| `facets.gravity` | [[Gravity]]: `//gravity` |
+| `facets.replacecolor` | [[Replace Color]]: `//replacecolor` |
+| `facets.typereplace` | [[Type Replace]]: `//typereplace` |
 | `facets.variants` | [[Variants]]: `/variant`, `/family` |
 | `facets.menu` | The [[Menu]] (right click with a nether star) |
 | `facets.reload` | `/facets reload` |

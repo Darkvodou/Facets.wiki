@@ -34,10 +34,23 @@
 | `marker.enabled` | `true` | Shows the symmetry point with particles |
 | `marker.refresh-ticks` | `10` | Ticks between two refreshes |
 
+### aim
+| Option | Default | Description |
+|---|---|---|
+| `max-range` | `1024` | Farthest block `#faim` and `#faimtype` can take ([[Aim Mask]]) |
+
 ### menu
 | Option | Default | Description |
 |---|---|---|
 | `item` | `nether_star` | Item opening the [[Menu]] with a right click |
+
+### commands
+| Option | Default | Description |
+|---|---|---|
+| `priority` | `loft`, `rpos1`, `rpos2`, `replacecolor`, `typereplace` | Facets commands that go before the ones of other plugins with the same name or alias |
+
+Other plugins may have commands with the same name (Arceon also has `//loft`, `//replacecolor`...). The commands listed here go first, with their aliases: `replacecolor` also gives priority to `//cr`, and an alias works too.
+The other plugin's command stays available with its prefix, for example `/arceon:/loft`.
 
 ## messages.yml
 Messages use legacy color codes (`&7`, `&c`...) and `&#rrggbb` for hex colors. Placeholders are written `{name}`.
