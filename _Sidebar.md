@@ -5,6 +5,8 @@
 
 **Masks and patterns**
 - [[Panes Mask]]
+- [[Glass Mask]]
+- [[Hotbar Mask]]
 - [[Aim Mask]]
 - [[Current Mask]]
 - [[Occlusion Masks]]
@@ -13,6 +15,7 @@
 - [[Fuzzy Fill]]
 - [[Symmetry]]
 - [[Gravity]]
+- [[Speed]]
 - [[Replace Color]]
 - [[Type Replace]]
 - [[Variants]]

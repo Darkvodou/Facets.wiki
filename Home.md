@@ -15,6 +15,8 @@ A growing toolbox for builders using [FastAsyncWorldEdit](https://github.com/Int
 | Page | Syntax | What it does |
 |---|---|---|
 | [[Panes Mask]] | `#panes` | Every glass pane; as a pattern, a random one |
+| [[Glass Mask]] | `#glass` | Every glass and glass pane; as a pattern, a random one |
+| [[Hotbar Mask]] | `#fhotbar` | The blocks of your hotbar; as a pattern, a random one |
 | [[Aim Mask]] | `#faim`, `#faimtype` | The block you are looking at, or its type |
 | [[Current Mask]] | `#gcurrent`, `#fcurrent` | Your global mask, or the mask of the brush in hand |
 | [[Occlusion Masks]] | `#noocclusion`, `#occluded` | The blocks you can see through, and the blocks seen through them |
@@ -24,8 +26,9 @@ A growing toolbox for builders using [FastAsyncWorldEdit](https://github.com/Int
 | Tool | Command | What it does |
 |---|---|---|
 | [[Fuzzy Fill]] | `//fuzzyfill` | Fills the air around you without leaking through small holes |
-| [[Symmetry]] | `//sym` | Copies your building around a point, by hand and with FAWE |
+| [[Symmetry]] | `//sym`, `//sym2` | Copies your building around one or two points, by hand and with FAWE |
 | [[Gravity]] | `//gravity` | Makes the sand, gravel and concrete powder you set with FAWE fall |
+| [[Speed]] | `/speed` | Your flight or walking speed, from 0 to 10 |
 | [[Replace Color]] | `//replacecolor` | Changes the color of the blocks in the selection, keeping their state |
 | [[Type Replace]] | `//typereplace` | Changes the type of the blocks (oak to spruce), keeping their state |
 | [[Variants]] | `/variant`, `/family` | The other shapes or the family of the block in hand |

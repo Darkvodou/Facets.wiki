@@ -13,4 +13,6 @@ As a pattern, `#panes` places a random glass pane for each block. A replaced pan
 //replace #panes #panes
 ```
 
+For the glass blocks and the panes together, see [[Glass Mask]].
+
 ![Panes replaced with #panes](images/panes-mask.png)

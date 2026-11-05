@@ -27,8 +27,9 @@
 | Option | Default | Description |
 |---|---|---|
 | `max-range` | `128` | Largest distance from the point at which blocks are copied |
-| `default-type` | `cross2d` | Type used by `//sym set` when none is given |
+| `default-type` | `cross2d` | Type used by `//sym set` and `//sym2 set` when none is given |
 | `confirm-seconds` | `20` | Time to `//confirm` a FAWE edit going beyond the player's range |
+| `aim-range` | `1024` | Farthest block `//sym placeaim` and `//sym2 placeaim` can put the point on |
 | `worldedit` | `true` | Copies FAWE edits |
 | `vanilla` | `true` | Copies blocks placed and broken by hand, and sign text |
 | `marker.enabled` | `true` | Shows the symmetry point with particles |
@@ -47,7 +48,7 @@
 ### commands
 | Option | Default | Description |
 |---|---|---|
-| `priority` | `loft`, `rpos1`, `rpos2`, `replacecolor`, `typereplace` | Facets commands that go before the ones of other plugins with the same name or alias |
+| `priority` | `loft`, `rpos1`, `rpos2`, `replacecolor`, `typereplace`, `speed` | Facets commands that go before the ones of other plugins with the same name or alias |
 
 Other plugins may have commands with the same name (Arceon also has `//loft`, `//replacecolor`...). The commands listed here go first, with their aliases: `replacecolor` also gives priority to `//cr`, and an alias works too.
 The other plugin's command stays available with its prefix, for example `/arceon:/loft`.

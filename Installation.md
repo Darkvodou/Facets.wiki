@@ -16,8 +16,9 @@
 |---|---|
 | `facets.loft` | Loft selection, `//loft`, `//rpos1`, `//rpos2` |
 | `facets.fuzzyfill` | `//fuzzyfill`, `//fuzzyfillr`, `//fuzzyfills` |
-| `facets.symmetry` | [[Symmetry]]: `//sym` |
+| `facets.symmetry` | [[Symmetry]]: `//sym`, `//sym2` |
 | `facets.gravity` | [[Gravity]]: `//gravity` |
+| `facets.speed` | [[Speed]]: `/speed` |
 | `facets.replacecolor` | [[Replace Color]]: `//replacecolor` |
 | `facets.typereplace` | [[Type Replace]]: `//typereplace` |
 | `facets.variants` | [[Variants]]: `/variant`, `/family` |

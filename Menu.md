@@ -9,9 +9,12 @@ The menu reopens on the last tab you used. Its buttons run the usual commands, s
 
 ## Symmetry tab
 - Current symmetry: type, point, world and range.
-- **Set the point here**, **pause / resume**, **remove**.
-- One button per [[Symmetry]] type: changes the type, or creates the symmetry if you have none.
-- Range: `-50`, `-10`, `-1`, `+1`, `+10`, `+50`, and **minimum** (1) or **maximum** at both ends. The spyglass shows the current range.
+- **Set the point here**, **pause / resume**, **remove** (both symmetries).
+- Second symmetry: its state, **set the second point here**, and **remove the second symmetry** only.
+- One row of [[Symmetry]] types for the first symmetry: changes the type, or creates the symmetry if you have none.
+- One row of types for the second symmetry: changes its type, or creates it. The types that would go over 768 blocks per block are locked.
+- `planxz` and `planzx` are not in the menu: use the commands.
+- Range, on the bottom row: `-50`, `-10`, `-1`, `+1`, `+10`, `+50`, and **minimum** (1) or **maximum** at both ends. The spyglass shows the current range.
 
 ![Symmetry tab](images/menu-symmetry.png)
 

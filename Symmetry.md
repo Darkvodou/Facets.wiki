@@ -4,6 +4,8 @@ Copies your building around a point in real time:
 - blocks placed and broken by hand, and the text written on signs;
 - every FAWE edit: commands, brushes, pastes... Copies made through FAWE are undone with `//undo`.
 
+The mask of `//replace`, `//replacenear` and `//removenear` applies to the copies too: only the matching blocks on the symmetric side are changed.
+
 ![Building with a star2d symmetry](images/symmetry-overview.png)
 
 ## Commands
@@ -11,13 +13,32 @@ Copies your building around a point in real time:
 | Command | Effect |
 |---|---|
 | `//sym set [type]` | Puts the symmetry point at your feet |
+| `//sym placeaim [type]` | Puts the symmetry point on the block you are looking at |
 | `//sym type <type>` | Changes the type without moving the point |
 | `//sym range <blocks \| max>` | Range around the point, capped by the configuration |
 | `//sym toggle` | Pauses or resumes |
-| `//sym off` | Removes the symmetry |
+| `//sym off` | Removes the symmetry, and the second one |
 | `//sym info` | Shows the current symmetry |
 
 Without a type, `//sym set` keeps your previous type, or uses `symmetry.default-type` from the [[Configuration]].
+`//sym placeaim` takes a block up to `symmetry.aim-range` away (1024 blocks by default).
+
+## Second symmetry
+
+A second point copies your blocks **and the copies of the first symmetry**: a `cross2d` and a `planx` further away give the four copies, then each of them mirrored across the second plane.
+
+| Command | Effect |
+|---|---|
+| `//sym2 set [type]` | Puts the second symmetry point at your feet |
+| `//sym2 placeaim [type]` | Puts it on the block you are looking at |
+| `//sym2 type <type>` | Changes its type without moving the point |
+| `//sym2 off` | Removes the second symmetry, keeping the first |
+| `//sym2 info` | Shows the second symmetry |
+
+- The second point needs a first one, in the same world.
+- Each symmetry copies what is within the range of its own point. The range and the pause (`//sym range`, `//sym toggle`) are shared.
+- At most 768 blocks per block: `megastar` + `star3d`. Two `megastar` cannot be combined.
+- `//sym set` moves the first point and keeps the second one.
 
 The point is shown by particles, in a shape and a color of its own for each type, and gray when paused:
 
@@ -25,6 +46,7 @@ The point is shown by particles, in a shape and a color of its own for each type
 |---|---|---|
 | `simple2d` | Horizontal circle around a vertical line | Orange |
 | `planx` / `plany` / `planz` | A square in the mirror plane | Red / green / blue, the colors of the axes |
+| `planxz` / `planzx` | A square in the diagonal plane | Pink / turquoise |
 | `cross2d` | Two vertical squares | Magenta |
 | `cross3d` | Three squares | White |
 | `star2d` | Horizontal star of eight arms | Yellow |
@@ -41,6 +63,7 @@ Everything here can also be done from the Symmetry tab of the [[Menu]].
 |---|---|---|
 | `simple2d` | Half turn around the vertical axis | 2 |
 | `planx` / `plany` / `planz` | Mirror across one plane | 2 |
+| `planxz` / `planzx` | Mirror across one vertical diagonal plane (x = z, x = -z), those of `star2d`. Command only, not in the menu | 2 |
 | `cross2d` | `planx` + `planz` | 4 |
 | `cross3d` | All three planes | 8 |
 | `star2d` | `cross2d` + 45° diagonals | 8 |
