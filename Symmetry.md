@@ -12,10 +12,12 @@ The mask of `//replace`, `//replacenear` and `//removenear` applies to the copie
 
 | Command | Effect |
 |---|---|
-| `//sym set [type]` | Puts the symmetry point at your feet |
-| `//sym placeaim [type]` | Puts the symmetry point on the block you are looking at |
+| `//sym set [type] [even \| odd]` | Puts the symmetry point at your feet |
+| `//sym placeaim [type] [even \| odd]` | Puts the symmetry point on the block you are looking at |
 | `//sym type <type>` | Changes the type without moving the point |
 | `//sym range <blocks \| max>` | Range around the point, capped by the configuration |
+| `//sym swap` | Swaps the first and the second symmetry |
+| `//sym share [player]` | Shares your symmetries in the chat, or with one player |
 | `//sym toggle` | Pauses or resumes |
 | `//sym off` | Removes the symmetry, and the second one |
 | `//sym info` | Shows the current symmetry |
@@ -23,20 +25,31 @@ The mask of `//replace`, `//replacenear` and `//removenear` applies to the copie
 Without a type, `//sym set` keeps your previous type, or uses `symmetry.default-type` from the [[Configuration]].
 `//sym placeaim` takes a block up to `symmetry.aim-range` away (1024 blocks by default).
 
+### Even and odd points
+An `odd` point is on a block, which is its own copy. An `even` point is between blocks, so the blocks go in pairs: two blocks wide walls, four blocks wide towers...
+- With `set`, an even point goes on the nearest block edges at your feet.
+- With `placeaim`, it goes on the face you are looking at.
+- Without `even` or `odd`, the previous parity is kept.
+
+### Sharing
+`//sym share` shows your symmetries in the chat (type and point), and `//sym share <player>` only to that player.
+Each one has two buttons: **[As my sym 1]** and **[As my sym 2]** take it as your first or second symmetry.
+
 ## Second symmetry
 
 A second point copies your blocks **and the copies of the first symmetry**: a `cross2d` and a `planx` further away give the four copies, then each of them mirrored across the second plane.
 
 | Command | Effect |
 |---|---|
-| `//sym2 set [type]` | Puts the second symmetry point at your feet |
-| `//sym2 placeaim [type]` | Puts it on the block you are looking at |
+| `//sym2 set [type] [even \| odd]` | Puts the second symmetry point at your feet |
+| `//sym2 placeaim [type] [even \| odd]` | Puts it on the block you are looking at |
 | `//sym2 type <type>` | Changes its type without moving the point |
+| `//sym2 toggle` | Pauses or resumes the second symmetry only, keeping it |
 | `//sym2 off` | Removes the second symmetry, keeping the first |
 | `//sym2 info` | Shows the second symmetry |
 
 - The second point needs a first one, in the same world.
-- Each symmetry copies what is within the range of its own point. The range and the pause (`//sym range`, `//sym toggle`) are shared.
+- Each symmetry copies what is within the range of its own point. The range and `//sym toggle` apply to both; `//sym2 toggle` pauses the second one only.
 - At most 768 blocks per block: `megastar` + `star3d`. Two `megastar` cannot be combined.
 - `//sym set` moves the first point and keeps the second one.
 

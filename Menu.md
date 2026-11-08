@@ -9,8 +9,10 @@ The menu reopens on the last tab you used. Its buttons run the usual commands, s
 
 ## Symmetry tab
 - Current symmetry: type, point, world and range.
-- **Set the point here**, **pause / resume**, **remove** (both symmetries).
-- Second symmetry: its state, **set the second point here**, and **remove the second symmetry** only.
+- **Set the point here** (right click: between blocks, for an even symmetry), **pause / resume**, **remove** (both symmetries).
+- Second symmetry: its state, **set the second point here** (right click: even), **pause / resume** the second one only, and **remove the second symmetry** only.
+- **Swap the symmetries** (ender pearl): the first becomes the second and the second the first.
+- **Share in the chat** (bell): each player can click a symmetry to take it as their first or second.
 - One row of [[Symmetry]] types for the first symmetry: changes the type, or creates the symmetry if you have none.
 - One row of types for the second symmetry: changes its type, or creates it. The types that would go over 768 blocks per block are locked.
 - `planxz` and `planzx` are not in the menu: use the commands.
