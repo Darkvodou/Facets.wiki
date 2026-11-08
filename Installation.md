@@ -18,6 +18,7 @@
 | `facets.fuzzyfill` | `//fuzzyfill`, `//fuzzyfillr`, `//fuzzyfills` |
 | `facets.symmetry` | [[Symmetry]]: `//sym`, `//sym2` |
 | `facets.gravity` | [[Gravity]]: `//gravity` |
+| `facets.fixcover` | [[Fix Cover]]: `//fixcover` |
 | `facets.speed` | [[Speed]]: `/speed` |
 | `facets.replacecolor` | [[Replace Color]]: `//replacecolor` |
 | `facets.typereplace` | [[Type Replace]]: `//typereplace` |

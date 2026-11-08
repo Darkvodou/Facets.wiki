@@ -15,6 +15,7 @@
 - [[Fuzzy Fill]]
 - [[Symmetry]]
 - [[Gravity]]
+- [[Fix Cover]]
 - [[Speed]]
 - [[Replace Color]]
 - [[Type Replace]]
