@@ -3,7 +3,7 @@
 **Selections**
 - [[Loft]]
 
-**Masks and patterns**
+**Masks**
 - [[Panes Mask]]
 - [[Glass Mask]]
 - [[Hotbar Mask]]
@@ -11,16 +11,26 @@
 - [[Current Mask]]
 - [[Occlusion Masks]]
 
+**Patterns**
+- [[Panes Mask]]
+- [[Glass Mask]]
+- [[Hotbar Mask]]
+- [[Aim Mask]]
+
 **Tools**
 - [[Fuzzy Fill]]
 - [[Symmetry]]
 - [[Gravity]]
 - [[Fix Cover]]
+- [[Deform Magnet]]
 - [[Speed]]
 - [[Replace Color]]
 - [[Type Replace]]
 - [[Variants]]
 - [[Menu]]
+
+**Brushes**
+- [[Magnet Brush]]
 
 **Setup**
 - [[Installation]]
