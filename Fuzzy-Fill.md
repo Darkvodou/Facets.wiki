@@ -16,6 +16,10 @@ The fill moves a cube of side tolerance + 1 through the air (a square when it fi
 
 ![The same cave filled with the tolerances 0, 1 and 2](images/fuzzyfill-tolerances.png)
 
+In game, a hull with a crack 1 block wide: tolerance 1 stops at it. With a second crack 2 blocks wide, tolerance 2 still stops, but tolerance 1 leaks through it and fills the whole radius.
+
+![A hull filled with tolerance 1, then with a second wider crack: tolerance 2, tolerance 1](images/fuzzyfill-tolerances-ingame.png)
+
 Stand in the air you want to fill, then run the command.
 
 ![Before: a cave with a hole in its wall](images/fuzzyfill-before.png)
