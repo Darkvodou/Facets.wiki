@@ -23,7 +23,7 @@ Pale moss carpets lie on the block below when it holds them, and climb the whole
 
 ## Blocks on one face
 
-Ladders, shelves, banners, trapdoors, amethyst clusters and buds hold on a single face. Their current placement doesn't matter, only the blocks around them:
+Ladders, shelves, banners, trapdoors, coral fans, buttons, amethyst clusters and buds hold on a single face. Their current placement doesn't matter, only the blocks around them:
 
 - One neighbor holds them: they turn to it.
 - Several do (a corner): they are removed. With `-r` (or `-random`), they turn to one of them at random.
@@ -35,6 +35,8 @@ Where they can hold:
 | Ladders, shelves | The walls (shelves keep their items) |
 | Banners | The walls, on a solid block: standing banners become wall banners, and keep their patterns |
 | Trapdoors | The walls (open), the floor (closed, bottom half), the ceiling (closed, top half) |
+| Coral fans | The walls (wall fans) and the floor (fans), not the ceiling; water stays when waterlogged |
+| Buttons | Every face: the walls, the floor and the ceiling |
 | Amethyst clusters and buds | Every face |
 
 Follows the global mask (`//gmask`): only the blocks it lets through are changed. For example `//gmask glow_lichen` fixes only the glow lichen.
