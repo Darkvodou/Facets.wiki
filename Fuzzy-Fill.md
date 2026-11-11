@@ -12,11 +12,9 @@ Fills the air around you without leaking through holes smaller than the toleranc
 
 The tolerance can be left out before a direction: `//fuzzyfill stone 20 north`.
 
-The fill moves a cube of side tolerance + 1 through the air (a square when it fills a single layer, like in the picture): it can't pass a hole narrower than that cube. The air right next to the cube is filled too, which plugs the holes and fills the nooks.
+The fill moves a cube of side tolerance + 1 through the air (a square when it fills a single layer): it can't pass a hole narrower than that cube. The air right next to the cube is filled too, which plugs the holes and fills the nooks.
 
-![The same cave filled with the tolerances 0, 1 and 2](images/fuzzyfill-tolerances.png)
-
-In game, a hull with a crack 1 block wide: tolerance 1 stops at it. With a second crack 2 blocks wide, tolerance 2 still stops, but tolerance 1 leaks through it and fills the whole radius.
+For example, a hull with a crack 1 block wide: tolerance 1 stops at it. With a second crack 2 blocks wide, tolerance 2 still stops, but tolerance 1 leaks through it and fills the whole radius.
 
 ![A hull filled with tolerance 1, then with a second wider crack: tolerance 2, tolerance 1](images/fuzzyfill-tolerances-ingame.png)
 
