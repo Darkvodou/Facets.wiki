@@ -4,9 +4,7 @@
 
 Without a radius, it works on your selection; with one, on the sphere around you (up to `fixcover.max-radius`, see [[Configuration]]).
 
-![Before: pale moss carpets set around a sphere](images/fixcover-before.png)
-
-![After //fixcover: the carpets cover the sphere](images/fixcover-after.png)
+![Pale moss carpets set around a sphere, before and after //fixcover: they end up covering it](images/fixcover-before-after.png)
 
 A neighbor holds a block when its face toward it is full: a stairs or a slab only holds on its full side, like in vanilla.
 The blocks fixed by the command never hold their neighbors, since they may turn or disappear.
