@@ -37,7 +37,7 @@ A growing toolbox for builders using [FastAsyncWorldEdit](https://github.com/Int
 | [[Fuzzy Fill]] | `//fuzzyfill` | Fills the air around you without leaking through small holes |
 | [[Symmetry]] | `//sym`, `//sym2` | Copies your building around one or two points, by hand and with FAWE |
 | [[Gravity]] | `//gravity` | Makes the sand, gravel and concrete powder you set with FAWE fall |
-| [[Fix Cover]] | `//fixcover` | Makes the glow lichen, sculk veins and vines cover the blocks next to them |
+| [[Fix Cover]] | `//fixcover` | Makes the lichen, vines, moss carpets, ladders, banners, trapdoors... fit the blocks next to them |
 | [[Deform Magnet]] | `//fdeform magnet` | Pulls the selection toward you, without holes |
 | [[Speed]] | `/speed` | Your flight or walking speed, from 0 to 10 |
 | [[Replace Color]] | `//replacecolor` | Changes the color of the blocks in the selection, keeping their state |

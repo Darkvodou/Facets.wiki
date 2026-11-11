@@ -1,15 +1,41 @@
 # Fix Cover
 
-`//fixcover [radius]` fixes the glow lichen, sculk veins, resin clumps and vines (permission `facets.fixcover`).
+`//fixcover [radius] [-r]` makes the blocks that hold on their neighbors fit the blocks next to them (permission `facets.fixcover`).
 
 Without a radius, it works on your selection; with one, on the sphere around you (up to `fixcover.max-radius`, see [[Configuration]]).
 
-Each plant covers every block next to it that can hold it, and loses its faces with nothing behind.
+![Before: pale moss carpets set around a sphere](images/fixcover-before.png)
 
-- A face is added on a neighbor with a full face toward the plant: a stairs or a slab only holds it on its full side, like in vanilla.
+![After //fixcover: the carpets cover the sphere](images/fixcover-after.png)
+
+A neighbor holds a block when its face toward it is full: a stairs or a slab only holds on its full side, like in vanilla.
+The blocks fixed by the command never hold their neighbors, since they may turn or disappear.
+A block left with nothing to hold on is removed (water stays when it was waterlogged).
+
+## Covers
+
+Glow lichen, sculk veins, resin clumps and vines cover every block next to them that can hold them, and lose their faces with nothing behind.
+
 - Glow lichen, sculk veins and resin clumps also cover the floor. Vines never do: they only cover walls and ceilings.
 - A hanging vine keeps the faces of the vine above it, up to the one holding on a block.
-- A plant with no face left is removed (water stays when it was waterlogged).
 
-Follows the global mask (`//gmask`): only the plants it lets through are changed. For example `//gmask glow_lichen` fixes only the glow lichen.
+Pale moss carpets lie on the block below when it holds them, and climb the whole height (`tall`) of every wall next to them.
+
+## Blocks on one face
+
+Ladders, shelves, banners, trapdoors, amethyst clusters and buds hold on a single face. Their current placement doesn't matter, only the blocks around them:
+
+- One neighbor holds them: they turn to it.
+- Several do (a corner): they are removed. With `-r` (or `-random`), they turn to one of them at random.
+
+Where they can hold:
+
+| Block | Faces |
+|---|---|
+| Ladders, shelves | The walls (shelves keep their items) |
+| Banners | The walls, on a solid block: standing banners become wall banners, and keep their patterns |
+| Trapdoors | The walls (open), the floor (closed, bottom half), the ceiling (closed, top half) |
+| Amethyst clusters and buds | Every face |
+
+Follows the global mask (`//gmask`): only the blocks it lets through are changed. For example `//gmask glow_lichen` fixes only the glow lichen.
 Undone with `//undo`.
