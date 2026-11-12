@@ -10,6 +10,7 @@ A type is a full block with the stairs, slabs, walls, fences, doors... named aft
 
 - With `oak_planks` and `spruce_planks`, oak stairs, slabs and doors become spruce ones.
 - With `oak_planks` and `diorite`, oak planks, stairs and slabs become diorite ones, and the doors are left as they are.
+- Fences become walls when the new type has no fence, and walls fences (`oak_planks` and `granite`: oak fences become granite walls). They keep their sides, and a wall shows its post unless it runs straight on.
 - Waxed copper stays waxed.
 
 Without types, a chest opens to choose the type to replace, then the new one. It lists the planks, the stones, bricks and sandstones, the nether, end and deepslate blocks, cut copper, tuff and the wools.
