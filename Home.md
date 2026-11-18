@@ -50,6 +50,7 @@ A growing toolbox for builders using [FastAsyncWorldEdit](https://github.com/Int
 | Brush | Command | What it does |
 |---|---|---|
 | [[Magnet Brush]] | `//fbrush magnet`, `//fbr magnet` | Left click chooses a zone, right click pulls it toward the point clicked |
+| [[Fix Cover Brush]] | `//fbrush fixcover`, `//fbr fixcover` | [[Fix Cover]] around the point clicked |
 
 ## Getting started
 - [[Installation]]

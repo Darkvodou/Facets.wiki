@@ -18,8 +18,8 @@
 | `facets.fuzzyfill` | `//fuzzyfill`, `//fuzzyfillr`, `//fuzzyfills` |
 | `facets.symmetry` | [[Symmetry]]: `//sym`, `//sym2` |
 | `facets.gravity` | [[Gravity]]: `//gravity` |
-| `facets.fixcover` | [[Fix Cover]]: `//fixcover` |
-| `facets.fdeform` | [[Deform Magnet]] and [[Magnet Brush]]: `//fdeform`, `//fbrush` |
+| `facets.fixcover` | [[Fix Cover]] and [[Fix Cover Brush]]: `//fixcover`, `//fbrush fixcover` |
+| `facets.fdeform` | [[Deform Magnet]] and [[Magnet Brush]]: `//fdeform`, `//fbrush magnet` |
 | `facets.speed` | [[Speed]]: `/speed` |
 | `facets.replacecolor` | [[Replace Color]]: `//replacecolor` |
 | `facets.typereplace` | [[Type Replace]]: `//typereplace` |

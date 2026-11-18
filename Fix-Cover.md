@@ -39,3 +39,5 @@ Where they can hold:
 
 Follows the global mask (`//gmask`): only the blocks it lets through are changed. For example `//gmask glow_lichen` fixes only the glow lichen.
 Undone with `//undo`.
+
+To fix the covers where you aim, use the [[Fix Cover Brush]].

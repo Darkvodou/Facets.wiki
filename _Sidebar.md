@@ -31,6 +31,7 @@
 
 **Brushes**
 - [[Magnet Brush]]
+- [[Fix Cover Brush]]
 
 **Setup**
 - [[Installation]]
