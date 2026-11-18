@@ -20,10 +20,12 @@ The mask of `//replace`, `//replacenear` and `//removenear` applies to the copie
 | `//sym share [player]` | Shares your symmetries in the chat, or with one player |
 | `//sym toggle` | Pauses or resumes |
 | `//sym off` | Removes the symmetry, and the second one |
+| `//sym restore` | Puts back the symmetries removed with `//sym off` |
 | `//sym info` | Shows the current symmetry |
 
 Without a type, `//sym set` keeps your previous type, or uses `symmetry.default-type` from the [[Configuration]].
 `//sym placeaim` takes a block up to `symmetry.aim-range` away (1024 blocks by default).
+`//sym1` is the same command as `//sym`.
 
 ### Even and odd points
 An `odd` point is on a block, which is its own copy. An `even` point is between blocks, so the blocks go in pairs: two blocks wide walls, four blocks wide towers...
@@ -46,12 +48,15 @@ A second point copies your blocks **and the copies of the first symmetry**: a `c
 | `//sym2 type <type>` | Changes its type without moving the point |
 | `//sym2 toggle` | Pauses or resumes the second symmetry only, keeping it |
 | `//sym2 off` | Removes the second symmetry, keeping the first |
+| `//sym2 restore` | Puts back the second symmetry removed with `//sym2 off` |
 | `//sym2 info` | Shows the second symmetry |
 
 - The second point needs a first one, in the same world.
 - Each symmetry copies what is within the range of its own point. The range and `//sym toggle` apply to both; `//sym2 toggle` pauses the second one only.
 - At most 768 blocks per block: `megastar` + `star3d`. Two `megastar` cannot be combined.
 - `//sym set` moves the first point and keeps the second one.
+- `//sym restore` and `//sym2 restore` put back the last removed symmetries, enabled. If you have some at that time, they are kept in turn, so restoring again swaps back. They are forgotten when you log out.
+- `//sym2 restore` needs a first symmetry in the world of the removed second one.
 
 The point is shown by particles, in a shape and a color of its own for each type, and gray when paused:
 

@@ -10,6 +10,7 @@ They fall through air, water, lava, grass and the other blocks replaced when pla
 - A block with nothing under it falls out of the world.
 - Only the blocks you set fall: removing the blocks under existing sand does not make it fall.
 - With a [[Symmetry]], the copies fall too.
+- The edit's mask (`/mask`, `/gmask`) is followed: nothing is written where the mask refuses, and a falling block lands on such a position instead of going through it.
 
 The gravity stays on after a restart (saved in `gravity.yml`).
 Undone with `//undo`.

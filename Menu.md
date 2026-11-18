@@ -9,8 +9,8 @@ The menu reopens on the last tab you used. Its buttons run the usual commands, s
 
 ## Symmetry tab
 - Current symmetry: type, point, world and range.
-- **Set the point here** (right click: between blocks, for an even symmetry), **pause / resume**, **remove** (both symmetries).
-- Second symmetry: its state, **set the second point here** (right click: even), **pause / resume** the second one only, and **remove the second symmetry** only.
+- **Set the point here** (right click: between blocks, for an even symmetry), **pause / resume**, **remove** (both symmetries). After a remove, **restore the symmetry** (totem) puts it back.
+- Second symmetry: its state, **set the second point here** (right click: even), **pause / resume** the second one only, and **remove the second symmetry** only. After that, **restore the second symmetry** (totem) puts it back.
 - **Swap the symmetries** (ender pearl): the first becomes the second and the second the first.
 - **Share in the chat** (bell): each player can click a symmetry to take it as their first or second.
 - One row of [[Symmetry]] types for the first symmetry: changes the type, or creates the symmetry if you have none.
