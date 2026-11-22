@@ -2,7 +2,7 @@
 
 `//fbrush fixcover <radius> [-r]` (alias `//fbr`) binds to the item in hand a FAWE brush doing [[Fix Cover]] where you aim (permission `facets.fixcover`).
 
-**Right click** fixes the covers of the sphere of the brush radius around the point clicked: the lichen, vines, moss carpets, ladders, banners, trapdoors, coral fans, buttons... fit the blocks next to them, like `//fixcover`.
+**Right click** fixes the covers of the sphere of the brush radius around the point clicked: the lichen, vines, moss carpets, ladders, banners, trapdoors, coral fans, buttons, stairs... fit the blocks next to them, like `//fixcover`.
 
 | Argument | What it does |
 |---|---|

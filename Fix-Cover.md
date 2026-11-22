@@ -37,6 +37,15 @@ Where they can hold:
 | Buttons | Every face: the walls, the floor and the ceiling |
 | Amethyst clusters and buds | Every face |
 
+## Stairs
+
+Stairs turn their full faces against the blocks that hold them: the back, the bottom (or the top, upside down) and, in an inner corner, both sides.
+
+- They take the placement with the most full faces against a block: with a wall and the ceiling, the back goes against the wall and they turn upside down; with two walls side by side and the floor, they become an inner corner.
+- Between placements as good, the one leaving the fewest full faces against nothing wins, then the one keeping its half (upside down or not). With `-r`, the half is picked at random instead.
+- Still several placements (two opposite walls with the floor): they are removed. With `-r`, they take one of them at random.
+- Every full face must be against a block: two for straight stairs (a wall and the floor or the ceiling), three for an inner corner (two walls side by side and the floor or the ceiling). Otherwise they are removed (water stays when they were waterlogged). With `-r`, one is enough: two walls side by side make a corner even with nothing below, and stairs against a single wall get a random half.
+
 Follows the global mask (`//gmask`): only the blocks it lets through are changed. For example `//gmask glow_lichen` fixes only the glow lichen.
 Undone with `//undo`.
 
