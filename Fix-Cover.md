@@ -1,6 +1,6 @@
 # Fix Cover
 
-`//fixcover [radius] [-r]` makes the blocks that hold on their neighbors fit the blocks next to them (permission `facets.fixcover`).
+`//fixcover [radius] [-r] [-n -s -e -w -u -d]` makes the blocks that hold on their neighbors fit the blocks next to them (permission `facets.fixcover`).
 
 Without a radius, it works on your selection; with one, on the sphere around you (up to `fixcover.max-radius`, see [[Configuration]]).
 
@@ -45,6 +45,12 @@ Stairs turn their full faces against the blocks that hold them: the back, the bo
 - Between placements as good, the one leaving the fewest full faces against nothing wins, then the one keeping its half (upside down or not). With `-r`, the half is picked at random instead.
 - Still several placements (two opposite walls with the floor): they are removed. With `-r`, they take one of them at random.
 - Every full face must be against a block: two for straight stairs (a wall and the floor or the ceiling), three for an inner corner (two walls side by side and the floor or the ceiling). Otherwise they are removed (water stays when they were waterlogged). With `-r`, one is enough: two walls side by side make a corner even with nothing below, and stairs against a single wall get a random half.
+
+## Directions
+
+`-n`, `-s`, `-e`, `-w`, `-u` and `-d` forbid the blocks facing north, south, east, west, up and down: they can no longer hold on the block to the south, north, west, east, below and above. `-u` keeps them off the floor (stairs the right way up, lichen on the floor), `-d` off the ceiling (upside down stairs). They can be grouped, with `-r` too: `-es` or `-res`. Each has a long name, written alone: `-north`, `-south`, `-east`, `-west`, `-up`, `-down` (and `-random`).
+
+For example, `//fixcover 10 -es` on stairs only turns their backs to the south or the east (their steps to the north or the west), and `//fixcover -u` keeps the lichen and the buttons off the floor.
 
 Follows the global mask (`//gmask`): only the blocks it lets through are changed. For example `//gmask glow_lichen` fixes only the glow lichen.
 Undone with `//undo`.
