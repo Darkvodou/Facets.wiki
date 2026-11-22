@@ -1,6 +1,6 @@
 # Magnet Brush
 
-`//fbrush magnet [radius] [force] [-m <mask>] [-t]` (alias `//fbr`) binds to the item in hand a FAWE brush doing [[Deform Magnet]] where you aim (permission `facets.fdeform`).
+`//fbrush magnet [radius] [force] [-m <mask>] [-t]` (alias `//fbr`, both also work with one slash: `/fbrush`, `/fbr`) binds to the item in hand a FAWE brush doing [[Deform Magnet]] where you aim (permission `facets.fdeform`).
 
 It works in two clicks:
 1. **Left click** chooses the zone: the sphere of the brush radius around the point clicked.
