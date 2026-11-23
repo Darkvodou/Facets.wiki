@@ -15,11 +15,13 @@ The mask of `//replace`, `//replacenear` and `//removenear` applies to the copie
 | `//sym set [type] [even \| odd]` | Puts the symmetry point at your feet |
 | `//sym placeaim [type] [even \| odd]` | Puts the symmetry point on the block you are looking at |
 | `//sym type <type>` | Changes the type without moving the point |
+| `//sym add <plane>` | Adds a plane to the symmetry (`star2d` + `plany` is `star3d`) |
+| `//sym remove <plane>` | Removes a plane from the symmetry (`star3d` without `plany` is `star2d`) |
 | `//sym range <blocks \| max>` | Range around the point, capped by the configuration |
 | `//sym swap` | Swaps the first and the second symmetry |
 | `//sym share [player]` | Shares your symmetries in the chat, or with one player |
 | `//sym toggle` | Pauses or resumes |
-| `//sym off` | Removes the symmetry, and the second one |
+| `//sym off` | Removes the symmetry, and the second one (also `//sym remove` without a plane) |
 | `//sym restore` | Puts back the symmetries removed with `//sym off` |
 | `//sym info` | Shows the current symmetry |
 
@@ -32,6 +34,26 @@ An `odd` point is on a block, which is its own copy. An `even` point is between 
 - With `set`, an even point goes on the nearest block edges at your feet.
 - With `placeaim`, it goes on the face you are looking at.
 - Without `even` or `odd`, the previous parity is kept.
+
+### Adding and removing planes
+`//sym add <plane>` and `//sym remove <plane>` change the type by its planes, without moving the point. The planes are `planx`, `plany`, `planz`, `planxz` and `planzx`.
+
+| You have | Command | You get |
+|---|---|---|
+| `planx` | `//sym add planz` | `cross2d` |
+| `planxz` | `//sym add planzx` | `diagonal2d` |
+| `cross2d` | `//sym add planxz` | `star2d` |
+| `star2d` | `//sym add plany` | `star3d` |
+| `star3d` | `//sym remove plany` | `star2d` |
+| `star3d` | `//sym remove planxz` | `cross3d` |
+| `cross2d` | `//sym remove planx` | `planz` |
+| `planxz` | `//sym remove planxz` | No symmetry left |
+
+- **Adding** gives the type that has all the planes. When no type has exactly these copies (`planx` + `plany`), the command says so and changes nothing.
+- **Removing** gives the largest type that keeps the other planes.
+- **Planes that go together.** A straight plane and a diagonal bring back the other straight plane: the mirror of `planx` across the diagonal is `planz`. So `star3d` without `planz` cannot keep `planx`: it becomes `diagonal3d`, and a message tells you that `planx` went too. In the same way, `star2d` without `planxz` loses `planzx` and becomes `cross2d`.
+- **The last plane.** Removing it removes the symmetry, like `//sym off`, and `//sym restore` puts it back. When you have a second symmetry, it becomes the first, and the removed one can come back as the second with `//sym2 restore`.
+- The limit of copies of the two symmetries applies, as with `//sym type`.
 
 ### Sharing
 `//sym share` shows your symmetries in the chat (type and point), and `//sym share <player>` only to that player.
@@ -46,8 +68,10 @@ A second point copies your blocks **and the copies of the first symmetry**: a `c
 | `//sym2 set [type] [even \| odd]` | Puts the second symmetry point at your feet |
 | `//sym2 placeaim [type] [even \| odd]` | Puts it on the block you are looking at |
 | `//sym2 type <type>` | Changes its type without moving the point |
+| `//sym2 add <plane>` | Adds a plane to the second symmetry |
+| `//sym2 remove <plane>` | Removes a plane from the second symmetry, and the second symmetry with its last plane |
 | `//sym2 toggle` | Pauses or resumes the second symmetry only, keeping it |
-| `//sym2 off` | Removes the second symmetry, keeping the first |
+| `//sym2 off` | Removes the second symmetry, keeping the first (also `//sym2 remove` without a plane) |
 | `//sym2 restore` | Puts back the second symmetry removed with `//sym2 off` |
 | `//sym2 info` | Shows the second symmetry |
 
@@ -65,6 +89,8 @@ The point is shown by particles, in a shape and a color of its own for each type
 | `simple2d` | Horizontal circle around a vertical line | Orange |
 | `planx` / `plany` / `planz` | A square in the mirror plane | Red / green / blue, the colors of the axes |
 | `planxz` / `planzx` | A square in the diagonal plane | Pink / turquoise |
+| `diagonal2d` | Two squares in the diagonal planes | Coral |
+| `diagonal3d` | Two diagonal squares and a horizontal one | Lavender |
 | `cross2d` | Two vertical squares | Magenta |
 | `cross3d` | Three squares | White |
 | `star2d` | Horizontal star of eight arms | Yellow |
@@ -84,6 +110,8 @@ Everything here can also be done from the Symmetry tab of the [[Menu]].
 | `planxz` / `planzx` | Mirror across one vertical diagonal plane (x = z, x = -z), those of `star2d`. Command only, not in the menu | 2 |
 | `cross2d` | `planx` + `planz` | 4 |
 | `cross3d` | All three planes | 8 |
+| `diagonal2d` | `planxz` + `planzx`: `star2d` without `planx` and `planz`. Command only, not in the menu | 4 |
+| `diagonal3d` | `diagonal2d` + up/down mirror. Command only, not in the menu | 8 |
 | `star2d` | `cross2d` + 45° diagonals | 8 |
 | `star3d` | `star2d` + up/down mirror | 16 |
 | `megastar` | `star3d` around all three axes | 48 |
