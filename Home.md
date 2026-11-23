@@ -39,6 +39,7 @@ A growing toolbox for builders using [FastAsyncWorldEdit](https://github.com/Int
 | [[Gravity]] | `//gravity` | Makes the sand, gravel and concrete powder you set with FAWE fall |
 | [[Fix Cover]] | `//fixcover` | Makes the lichen, vines, moss carpets, ladders, banners, trapdoors, coral fans, buttons, stairs... fit the blocks next to them |
 | [[Deform Magnet]] | `//fdeform magnet` | Pulls the selection toward you, without holes |
+| [[Farwand]] | `//farwand` | The FAWE far wand stays bound after you log out and after a restart |
 | [[Speed]] | `/speed` | Your flight or walking speed, from 0 to 10 |
 | [[Replace Color]] | `//replacecolor` | Changes the color of the blocks in the selection, keeping their state |
 | [[Type Replace]] | `//typereplace` | Changes the type of the blocks (oak to spruce), keeping their state |

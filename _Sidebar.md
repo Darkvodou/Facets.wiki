@@ -23,6 +23,7 @@
 - [[Gravity]]
 - [[Fix Cover]]
 - [[Deform Magnet]]
+- [[Farwand]]
 - [[Speed]]
 - [[Replace Color]]
 - [[Type Replace]]
