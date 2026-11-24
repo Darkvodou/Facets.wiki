@@ -2,6 +2,7 @@
 
 Copies your building around a point in real time:
 - blocks placed and broken by hand, and the text written on signs;
+- what a right click changes on a block: doors, trapdoors and fence gates opened, levers pulled, repeater delays, comparator modes, note blocks...
 - every FAWE edit: commands, brushes, pastes... Copies made through FAWE are undone with `//undo`.
 
 The mask of `//replace`, `//replacenear` and `//removenear` applies to the copies too: only the matching blocks on the symmetric side are changed.
@@ -148,6 +149,8 @@ Copies are turned along with their position:
 - Buttons, levers, bells, lanterns, pointed dripstone, crafters...
 
 ![Stair corners mirrored](images/symmetry-stairs.png)
+
+A right click only changes on the copies what it changed on your block (`open`, `powered`, `delay`...), mirrored, and only where the copy is still the same block. The rest of the copy stays as it is.
 
 With `megastar`, some copies lie on their side. Blocks that can turn every way follow (logs, pistons, observers...), and so do stairs whenever their shape allows it: straight stairs whose step stays horizontal, and inner corners. The others are placed as you placed them: outer corners, slabs, doors, fences, signs...
 
